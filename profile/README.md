@@ -33,8 +33,8 @@ Vouch issues short-lived SSH keys, AWS sessions, GitHub tokens, and Kubernetes c
 
 ## License
 
-- **CLI, Agent, Common** — Apache-2.0 OR MIT
-- **Server** — Business Source License 1.1 (converts to Apache-2.0 after 2 years)
+- **All crates** — Apache-2.0 OR MIT
+- **Documentation** — CC-BY-4.0
 
 ## Links
 
